@@ -43,4 +43,3 @@ and a Login Menu
 
 ### High Score Table
 
-![High Score Table](https://i.ibb.co/P14jNPR/Webp-net-resizeimage.jpg)
