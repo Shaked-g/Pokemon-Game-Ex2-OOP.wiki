@@ -41,3 +41,6 @@ and a Login Menu
 ![Pokemon Game Demo](https://i.ibb.co/wrZt80f/Webp-net-resizeimage-1.png)
 
 
+### High Score Table
+
+![High Score Table](https://i.ibb.co/P14jNPR/Webp-net-resizeimage.jpg)
