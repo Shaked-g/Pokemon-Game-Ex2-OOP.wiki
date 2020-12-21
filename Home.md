@@ -4,6 +4,8 @@
 The project is split into two parts, the first part is a an implementation of a weighted directed graph and path finding algorithms
 and the second part is a "Pokémon Game" which uses the graph and algorithm to traverse and play the game.
 
+in order to run the game you need to run Ex2.jar
+
 ### The First Part:
 The first part of the project is located in the api folder which is located in the src folder.
 The api folder contains the classes for the weighted directed graph. 
