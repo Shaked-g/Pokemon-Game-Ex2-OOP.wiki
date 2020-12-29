@@ -45,3 +45,4 @@ and a Login Menu
 
 ### High Score Table
 
+![High Score Table](https://camo.githubusercontent.com/97eb85dee5cfd46f4e5c5e45a7aaf6c2ca27399e422363a5c055930b1ee3501a/68747470733a2f2f692e6962622e636f2f5031346a4e50522f576562702d6e65742d726573697a65696d6167652e6a7067)
